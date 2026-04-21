@@ -1,0 +1,10 @@
+{
+  "name": "it-task-manager-backend",
+  "version": "1.0.0",
+  "description": "IT Task Manager Backend API - Python Flask",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py"
+  },
+  "dependencies": {}
+}
